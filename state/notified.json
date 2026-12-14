@@ -1,6 +1,6 @@
 {
 	"version": 2,
-	"lastUpdated": "2026-12-14T00:14:49.828Z",
+	"lastUpdated": "2026-12-14T14:58:52.310Z",
 	"products": {
 		"20512944004": {
 			"name": "Glam Embellished Jelly Ballet Flats",
@@ -21,28 +21,28 @@
 			"brand": "VINCE",
 			"notifiedPrice": 119,
 			"notifiedAt": "2026-11-19T08:04:48.699Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20482802006": {
 			"name": "Cube Satin Wedge Slingback Pumps",
 			"brand": "ALAÏA",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-25T01:09:19.130Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503225001": {
 			"name": "Plexi Leather Wedge Mules",
 			"brand": "DRIES VAN NOTEN",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-25T20:15:48.628Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503227001": {
 			"name": "Sequin-Embroidered Slippers",
 			"brand": "DRIES VAN NOTEN",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T03:15:10.836Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513789003": {
 			"name": "Marley Leather Thong Sandals",
@@ -77,21 +77,21 @@
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-12-09T13:49:17.872Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512941003": {
 			"name": "Allure Jelly Ballet Flats",
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 29,
 			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512940007": {
 			"name": "Allure Jelly Ballet Flats",
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 29,
 			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-12-07T14:21:11.895Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512939003": {
 			"name": "Allure Jelly Ballet Flats",
@@ -114,26 +114,12 @@
 			"notifiedAt": "2026-11-27T14:28:34.653Z",
 			"lastSeen": "2026-12-04T08:26:58.414Z"
 		},
-		"20474550003": {
-			"name": "Edith Patent Sandals",
-			"brand": "AEYDE",
-			"notifiedPrice": 199,
-			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-11-30T01:39:48.427Z"
-		},
-		"20161324006": {
-			"name": "Arizona Big Buckle Leather Slide Sandals",
-			"brand": "BIRKENSTOCK",
-			"notifiedPrice": 59,
-			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20487674010": {
 			"name": "Barbara Suede Clog Mules",
 			"brand": "VINCE",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-11-27T14:28:34.653Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20489924003": {
 			"name": "Bisous Suede Mules",
@@ -189,7 +175,7 @@
 			"brand": "SALONDEJU",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-11-28T14:38:40.225Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512946003": {
 			"name": "Muse Embellished Jelly Ballet Flats",
@@ -198,13 +184,6 @@
 			"notifiedAt": "2026-11-29T02:42:55.205Z",
 			"lastSeen": "2026-12-14T00:14:49.435Z"
 		},
-		"20491830003": {
-			"name": "Arizona Big Buckle Leather Slide Sandals",
-			"brand": "BIRKENSTOCK",
-			"notifiedPrice": 59,
-			"notifiedAt": "2026-11-29T11:07:57.945Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20515772001": {
 			"name": "adidas Originals x Wales Bonner Gazelle Snakeskin-Embossed Leather Sneakers",
 			"brand": "ADIDAS",
@@ -212,19 +191,12 @@
 			"notifiedAt": "2026-11-29T19:37:37.307Z",
 			"lastSeen": "2026-12-05T08:33:52.357Z"
 		},
-		"20510527008": {
-			"name": "Jessica Beaded Leather Thong Sandals",
-			"brand": "REFORMATION",
-			"notifiedPrice": 39,
-			"notifiedAt": "2026-11-30T10:43:16.036Z",
-			"lastSeen": "2026-11-30T10:43:16.036Z"
-		},
 		"20474550006": {
 			"name": "Edith Patent Sandals",
 			"brand": "AEYDE",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-30T10:43:16.036Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506997004": {
 			"name": "Junie Leather Slingback Thong Sandals",
@@ -259,7 +231,7 @@
 			"brand": "REFORMATION",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-12-01T12:36:13.795Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515772008": {
 			"name": "adidas Originals x Wales Bonner Gazelle Snakeskin-Embossed Leather Sneakers",
@@ -436,7 +408,7 @@
 			"brand": "GANNI",
 			"notifiedPrice": 59,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20474551002": {
 			"name": "Zelia Sandals",
@@ -450,14 +422,14 @@
 			"brand": "COACH",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20508351010": {
 			"name": "New Knot Leather Ballet Flats",
 			"brand": "SALONDEJU",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20492956008": {
 			"name": "Mostro Prime Sneakers",
@@ -471,14 +443,14 @@
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-09T13:49:17.872Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20508352007": {
 			"name": "X Strap Mine Suede Sandals",
 			"brand": "SALONDEJU",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20491821002": {
 			"name": "Clea Leather Thong Sandals",
@@ -492,14 +464,14 @@
 			"brand": "REFORMATION",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20526813004": {
 			"name": "Jordyn Suede Clogs",
 			"brand": "REFORMATION",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513793010": {
 			"name": "Alyssa Suede Espadrille Wedge Sandals",
@@ -520,14 +492,14 @@
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 59,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512940007": {
 			"name": "Allure Jelly Ballet Flats",
 			"brand": "HEAVENLY JELLY",
 			"notifiedPrice": 59,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-07T14:21:11.895Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512939003": {
 			"name": "Allure Jelly Ballet Flats",
@@ -555,7 +527,7 @@
 			"brand": "SPINELLI KILCOLLIN",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506341002": {
 			"name": "Talita Snakeskin-Embossed Leather Mules",
@@ -569,7 +541,7 @@
 			"brand": "BEN AMUN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528445010": {
 			"name": "Olive Suede Western Boots",
@@ -583,14 +555,7 @@
 			"brand": "REFORMATION",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
-		},
-		"20474550003": {
-			"name": "Edith Patent Sandals",
-			"brand": "AEYDE",
-			"notifiedPrice": 399,
-			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-11-30T01:39:48.427Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20510524003": {
 			"name": "Serenity Bare Satin Slingback Sandals",
@@ -611,14 +576,14 @@
 			"brand": "EF COLLECTION",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20462576002": {
 			"name": "Priority Baggage Leather Magnetic Card Case",
 			"brand": "ANYA HINDMARCH",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20462584001": {
 			"name": "Pan Am First Class Leather Bag Charm",
@@ -632,7 +597,7 @@
 			"brand": "BALENCIAGA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485708001": {
 			"name": "Small Rider Bag",
@@ -646,28 +611,28 @@
 			"brand": "GUCCI",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20396365002": {
 			"name": "Rectangular Sunglasses",
 			"brand": "GUCCI",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20396365001": {
 			"name": "Rectangular Sunglasses",
 			"brand": "GUCCI",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20374480002": {
 			"name": "Square Sunglasses",
 			"brand": "GUCCI",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20374480001": {
 			"name": "Square Sunglasses",
@@ -681,7 +646,7 @@
 			"brand": "MIZUKI",
 			"notifiedPrice": 1863,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20448250001": {
 			"name": "Pink Puff Heart Charm",
@@ -695,14 +660,14 @@
 			"brand": "TKEES",
 			"notifiedPrice": 39,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519248003": {
 			"name": "Aqua Jelly Flip-Flops",
 			"brand": "TKEES",
 			"notifiedPrice": 39,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20236942002": {
 			"name": "14K Gold Diamond Dome Ring",
@@ -725,19 +690,12 @@
 			"notifiedAt": "2026-11-30T01:39:48.938Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20486191017": {
-			"name": "BW Army Shoes",
-			"brand": "ADIDAS",
-			"notifiedPrice": 49,
-			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20438475001": {
 			"name": "Jumbo 14K Gold Sasha Hoop Earrings",
 			"brand": "EF COLLECTION",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20490414001": {
 			"name": "Horse Bag Charm",
@@ -765,21 +723,21 @@
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528448006": {
 			"name": "Otto Mini Leather Western Boots",
 			"brand": "REFORMATION",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528447006": {
 			"name": "Otto Mini Snakeskin-Embossed Leather Western Boots",
 			"brand": "REFORMATION",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20415313001": {
 			"name": "Cléo Daniela 14K Gold Onyx Drop Earrings",
@@ -800,35 +758,35 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 149,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528450005": {
 			"name": "Orly Croc-Embossed Leather Western Boots",
 			"brand": "REFORMATION",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528449008": {
 			"name": "Orly Western Boots In Cow Print",
 			"brand": "REFORMATION",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513788002": {
 			"name": "Leora Lurex Mary Jane Ballet Flats",
 			"brand": "STUART WEITZMAN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513791003": {
 			"name": "Vinnie Patent Leather Wedge Thong Sandals",
 			"brand": "STUART WEITZMAN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518800001": {
 			"name": "Small Brooklyn Straw Shoulder Bag",
@@ -842,21 +800,21 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20483301001": {
 			"name": "Hammered Stones Chain Bracelet",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20483312001": {
 			"name": "Large Feather Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20495522001": {
 			"name": "Rita Python-Embossed Leather Pumps",
@@ -870,7 +828,7 @@
 			"brand": "EF COLLECTION",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515824001": {
 			"name": "The Sack Camp Patchwork Denim Shoulder Bag",
@@ -884,35 +842,35 @@
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20504117001": {
 			"name": "Rhinestone Chain Drop Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20504121001": {
 			"name": "Seashell Stud Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20504111001": {
 			"name": "Pear Rhinestone Cluster Ring",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20487674010": {
 			"name": "Barbara Suede Clog Mules",
 			"brand": "VINCE",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20448183001": {
 			"name": "999 Angel Number Charm",
@@ -933,21 +891,21 @@
 			"brand": "COACH",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20483307002": {
 			"name": "Crystal Arch Drop Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20483307001": {
 			"name": "Crystal Arch Drop Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20510509001": {
 			"name": "Julia Snakeskin-Embossed Thong Mules",
@@ -961,14 +919,7 @@
 			"brand": "BEN AMUN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
-		},
-		"20449030001": {
-			"name": "Callum Clip-On Earrings",
-			"brand": "BEN AMUN",
-			"notifiedPrice": 149,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90423412001": {
 			"name": "Mini Freya Tote",
@@ -982,28 +933,28 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466115001": {
 			"name": "Highlands Compact Wallet",
 			"brand": "BURBERRY",
 			"notifiedPrice": 530,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90469172001": {
 			"name": "Horseshoe Chain Pouch",
 			"brand": "BURBERRY",
 			"notifiedPrice": 900,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90468989001": {
 			"name": "Small Highlands Shoulder Bag",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1250,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466113001": {
 			"name": "Highlands Chain Strap Wallet?",
@@ -1017,21 +968,21 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 1190,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485662001": {
 			"name": "Garden Party Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485766001": {
 			"name": "Tulips Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20360215003": {
 			"name": "Tubular Aviator Sunglasses",
@@ -1045,49 +996,49 @@
 			"brand": "MAISON MARGIELA",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90497093001": {
 			"name": "Topstitched Leather Mini M Bag",
 			"brand": "MAJE",
 			"notifiedPrice": 208,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90497094001": {
 			"name": "Leather And Nylon Backpack",
 			"brand": "MAJE",
 			"notifiedPrice": 245,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90497095001": {
 			"name": "Mini Leather And Nylon Backpack",
 			"brand": "MAJE",
 			"notifiedPrice": 208,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439895001": {
 			"name": "Heart-Lock Bag Charm",
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 140,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439902001": {
 			"name": "Initial D Bag Charm",
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 126,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439892001": {
 			"name": "Most Wanted Bag Charm",
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 182,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439899001": {
 			"name": "Initial H Bag Charm",
@@ -1101,63 +1052,63 @@
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 126,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439909001": {
 			"name": "Initial V Bag Charm",
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 126,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20439894001": {
 			"name": "Wish Me Luck Bag Charm",
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 150,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521986001": {
 			"name": "Medium Play Canvas Tote Bag",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521981001": {
 			"name": "Polo Play Canvas Tote Bag",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90502888001": {
 			"name": "Mini Mambo Suede Bag",
 			"brand": "SANDRO",
 			"notifiedPrice": 267,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90477462001": {
 			"name": "Mini Mambo Suede Bag",
 			"brand": "SANDRO",
 			"notifiedPrice": 267,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90497363001": {
 			"name": "Ezmehralda Suede Bag",
 			"brand": "SANDRO",
 			"notifiedPrice": 375,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90474463001": {
 			"name": "Tangolino Leather And Suede Vanity Bag",
 			"brand": "SANDRO",
 			"notifiedPrice": 281,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90474461001": {
 			"name": "Le Mambo Plain Leather Bag",
@@ -1171,28 +1122,28 @@
 			"brand": "SANDRO",
 			"notifiedPrice": 360,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90469428001": {
 			"name": "Tangoso Suede And Leather Bucket Bag",
 			"brand": "SANDRO",
 			"notifiedPrice": 285,
 			"notifiedAt": "2026-12-04T17:29:52.971Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485792001": {
 			"name": "Large Bridle Tote",
 			"brand": "BURBERRY",
 			"notifiedPrice": 2550,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90475562001": {
 			"name": "Mini Reversible Bloomsbury Tote​",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1250,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90475559001": {
 			"name": "Medium Reversible Bloomsbury Tote?",
@@ -1213,7 +1164,7 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 1490,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90475510001": {
 			"name": "Small Check Folding Wallet",
@@ -1234,7 +1185,7 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 390,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90476083001": {
 			"name": "Medium Check Tote",
@@ -1248,42 +1199,42 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 1650,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90491967001": {
 			"name": "Small B Clip Messenger Bag",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1920,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90464556001": {
 			"name": "Small B Clip Messenger Bag",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1920,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90469088001": {
 			"name": "Mini Highlands Bowling Bag?",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1450,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466100001": {
 			"name": "Highlands Crossbody Bag",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1750,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466103001": {
 			"name": "Medium Highlands Shoulder Bag",
 			"brand": "BURBERRY",
 			"notifiedPrice": 1520,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466125001": {
 			"name": "Highlands Bowling Bag​",
@@ -1297,7 +1248,7 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 340,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90475410001": {
 			"name": "Check Belt",
@@ -1318,42 +1269,42 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 480,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90495515001": {
 			"name": "Check Charm Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 480,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90495516001": {
 			"name": "Check Charm Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 480,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90495558001": {
 			"name": "Etched Knight Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518807001": {
 			"name": "Kisslock 27 Fringe Straw Frame Bag",
 			"brand": "COACH",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20378487001": {
 			"name": "Mini Lola 14K Gold Chain Bracelet",
 			"brand": "EF COLLECTION",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515850001": {
 			"name": "The Large Mesh Pouch In Stripe Print",
@@ -1367,21 +1318,21 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 149,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521983001": {
 			"name": "Medium Play Raffia Tote Bag",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521982001": {
 			"name": "Mini Polo ID Beaded Shoulder Bag",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90491930001": {
 			"name": "Small Check Travel Pouch",
@@ -1395,21 +1346,21 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 250,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485795001": {
 			"name": "Daisy Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 250,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20504119001": {
 			"name": "Pear Rhinestone Cluster Stud Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20441801001": {
 			"name": "Imber Crystal Necklace",
@@ -1423,7 +1374,7 @@
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20492241001": {
 			"name": "Idyllia Crsytal Snowflake Bracelet",
@@ -1444,56 +1395,56 @@
 			"brand": "BADGLEY MISCHKA",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20532969001": {
 			"name": "Tabby 26 Fringe Straw Shoulder Bag",
 			"brand": "COACH",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20532970001": {
 			"name": "Tabby 26 Fringe Straw Shoulder Bag",
 			"brand": "COACH",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20522038001": {
 			"name": "Polo Bear Leather Bag Charm",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20522039001": {
 			"name": "Polo Bear Leather Bag Charm",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515823001": {
 			"name": "The Dakota Canvas Satchel",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20483306001": {
 			"name": "Crystal Prong Drop Earrings",
 			"brand": "OSCAR DE LA RENTA",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521984001": {
 			"name": "Small Polo Play Crochet Crossbody Tote Bag",
 			"brand": "POLO RALPH LAUREN",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20417328003": {
 			"name": "Florida Exquisite Patent Leather Slide Sandals",
@@ -1507,7 +1458,7 @@
 			"brand": "STAUD",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20504113001": {
 			"name": "Seaglass Collar Necklace",
@@ -1521,7 +1472,7 @@
 			"brand": "STAUD",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20422115001": {
 			"name": "14K Gold Diamond Letter Bracelet - R",
@@ -1549,14 +1500,14 @@
 			"brand": "MARTHA CALVO",
 			"notifiedPrice": 140,
 			"notifiedAt": "2026-11-19T08:04:49.018Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20489828007": {
 			"name": "Suede Loafer Mules",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-19T17:46:41.518Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20417328005": {
 			"name": "Florida Exquisite Patent Leather Slide Sandals",
@@ -1565,19 +1516,12 @@
 			"notifiedAt": "2026-11-29T19:37:37.545Z",
 			"lastSeen": "2026-12-04T17:29:49.178Z"
 		},
-		"90501793001": {
-			"name": "Metal Brooch With Rhinestones",
-			"brand": "WEEKEND MAX MARA",
-			"notifiedPrice": 91,
-			"notifiedAt": "2026-11-19T23:57:41.156Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"90500959001": {
 			"name": "Double-strand Necklace With Large And Small Beads",
 			"brand": "WEEKEND MAX MARA",
 			"notifiedPrice": 137,
 			"notifiedAt": "2026-11-19T23:57:41.156Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90475410003": {
 			"name": "Check Belt",
@@ -1626,77 +1570,77 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 530,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485712001": {
 			"name": "Floral Ekd Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466170001": {
 			"name": "Wide Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 490,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466168001": {
 			"name": "Wide Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 490,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466172001": {
 			"name": "Wide Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 490,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90466171001": {
 			"name": "Wide Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 490,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485668001": {
 			"name": "Etched Knight Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90495513001": {
 			"name": "Knight Folding Umbrella",
 			"brand": "BURBERRY",
 			"notifiedPrice": 450,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90462626001": {
 			"name": "Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 500,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90452770001": {
 			"name": "Ekd Wool Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 500,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485773001": {
 			"name": "Skinny Reversible Etched Knight Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 230,
 			"notifiedAt": "2026-11-23T01:11:11.497Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20508352003": {
 			"name": "X Strap Mine Suede Sandals",
@@ -1719,26 +1663,12 @@
 			"notifiedAt": "2026-11-23T21:46:39.885Z",
 			"lastSeen": "2026-12-05T00:18:01.858Z"
 		},
-		"20510518002": {
-			"name": "Salome Studded Leather Ballet Flats",
-			"brand": "REFORMATION",
-			"notifiedPrice": 129,
-			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
-		"20491830003": {
-			"name": "Arizona Big Buckle Leather Slide Sandals",
-			"brand": "BIRKENSTOCK",
-			"notifiedPrice": 149,
-			"notifiedAt": "2026-11-23T21:46:39.885Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20510526003": {
 			"name": "Jessica Beaded Leather Sandals",
 			"brand": "REFORMATION",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20496126002": {
 			"name": "Wave Suede Wedge Pumps",
@@ -1752,7 +1682,7 @@
 			"brand": "DRIES VAN NOTEN",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20464277001": {
 			"name": "14K Gold Fluted Heart Huggie Hoop Earrings",
@@ -1774,13 +1704,6 @@
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
 			"lastSeen": "2026-12-12T03:48:30.622Z"
-		},
-		"20485145001": {
-			"name": "14K Gold Butterfly Cuff Ring With Diamonds",
-			"brand": "SYDNEY EVAN",
-			"notifiedPrice": 999,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
 		},
 		"20463617001": {
 			"name": "Je Les V Crystal Hoop Earrings",
@@ -1836,7 +1759,7 @@
 			"brand": "SYDNEY EVAN",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20485129001": {
 			"name": "Gold Beaded Bracelet With 14K Gold Burst Diamond Flower Charm",
@@ -1857,7 +1780,7 @@
 			"brand": "JOHN HARDY",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20452176001": {
 			"name": "Surf Link Sterling Silver Ring",
@@ -1871,7 +1794,7 @@
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20381096001": {
 			"name": "Aquamarine Beaded Bracelet With 14K Gold Diamond Rondelle",
@@ -1885,14 +1808,14 @@
 			"brand": "JACQUEMUS",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20485135001": {
 			"name": "Sapphire Beaded Bracelet With 14K Gold Diamond Marquise Eye Charm",
 			"brand": "SYDNEY EVAN",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20464276001": {
 			"name": "14K Gold Plumeria Stud Earrings With Diamonds",
@@ -1906,21 +1829,14 @@
 			"brand": "SYDNEY EVAN",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
-		},
-		"20480370001": {
-			"name": "Small 14K Gold Twist Rope Huggie Earrings",
-			"brand": "SYDNEY EVAN",
-			"notifiedPrice": 699,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20526921001": {
 			"name": "The Hudson Woven Top Handle Bag",
 			"brand": "DEMELLIER",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20454269001": {
 			"name": "Volley Leather Sneakers",
@@ -1941,42 +1857,42 @@
 			"brand": "CHLOÉ",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512956001": {
 			"name": "Le Spiaggia Coeur Raffia Bag",
 			"brand": "JACQUEMUS",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515849001": {
 			"name": "The Large Mesh Tote Bag In Stripe Print",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506930001": {
 			"name": "Anchor Raffia Tote Bag",
 			"brand": "VERONICA BEARD",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513841001": {
 			"name": "Small Antigona Basket Bag",
 			"brand": "GIVENCHY",
 			"notifiedPrice": 1999,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518801001": {
 			"name": "Suede Barrel Bag",
 			"brand": "COACH",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-25T01:09:19.392Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503224006": {
 			"name": "Metallic Leather Wedge Mules",
@@ -2004,21 +1920,21 @@
 			"brand": "CHLOÉ",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538194001": {
 			"name": "Persimmon Crochet Bag Charm",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538195001": {
 			"name": "Lemon Crochet Bag Charm",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507862005": {
 			"name": "Lara Croc-Embossed Leather Pumps",
@@ -2032,42 +1948,42 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538197001": {
 			"name": "Small Loafer Suede Tote Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538198001": {
 			"name": "Small Loafer Leather Messenger Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20524413001": {
 			"name": "Le Bambino Long Shoulder Bag",
 			"brand": "JACQUEMUS",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538204001": {
 			"name": "Leather And Canvas Loafer Cabas Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538196001": {
 			"name": "Leather Loafer Pouch & Fish Acetate Comb",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20529751001": {
 			"name": "Small Elly Leather Tote Bag",
@@ -2081,7 +1997,7 @@
 			"brand": "CHLOE",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20488241001": {
 			"name": "Le Chiquito Long Leather Bag",
@@ -2109,7 +2025,7 @@
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519125005": {
 			"name": "Twisted Ribbon Moiré Slingback Pumps",
@@ -2123,49 +2039,49 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503909001": {
 			"name": "Bracelet Braided Leather Shoulder Bag",
 			"brand": "CHLOÉ",
 			"notifiedPrice": 2499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519127006": {
 			"name": "Twisted Ribbon Metallic Leather Slingback Pumps",
 			"brand": "GIVENCHY",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517771001": {
 			"name": "Loafer Suede Mules",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-11T10:40:45.470Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538201001": {
 			"name": "Loafer Suede Tote Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538202001": {
 			"name": "Leather Elongated Loafer Cabas Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 1599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538199001": {
 			"name": "Stretch Anchor Canvas & Leather Tote",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20529433001": {
 			"name": "Babe Mini Top Handle Bag In Antique Floral Denim",
@@ -2200,14 +2116,14 @@
 			"brand": "JOHN HARDY",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503905001": {
 			"name": "Medium Chloé Spin Suede Tote Bag",
 			"brand": "CHLOÉ",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20488245002": {
 			"name": "Le Petit Bisou Chaine Patent Leather Shoulder Bag",
@@ -2221,35 +2137,35 @@
 			"brand": "STONE ISLAND X NEW BALANCE",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20511393001": {
 			"name": "Silk Polka Dot Scarf",
 			"brand": "VALENTINO",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538408001": {
 			"name": "Floral Scarf",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503910001": {
 			"name": "Chloé Plissé Leather Shoulder Bag",
 			"brand": "CHLOÉ",
 			"notifiedPrice": 2499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20501847001": {
 			"name": "Donna Leather Shoulder Bag",
 			"brand": "KHAITE",
 			"notifiedPrice": 1999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519878005": {
 			"name": "Isla Striped Espadrille Flats",
@@ -2270,14 +2186,14 @@
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519129003": {
 			"name": "Sliced Square Metallic Leather Ballet Flats",
 			"brand": "GIVENCHY",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517770005": {
 			"name": "Loafer Suede Boots",
@@ -2291,28 +2207,28 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538200001": {
 			"name": "Small Beaded Bulb Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538200002": {
 			"name": "Small Beaded Bulb Bag",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20535793003": {
 			"name": "Abzorb 2010 Sneakers",
 			"brand": "NEW BALANCE",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513960003": {
 			"name": "TF100 Sneakers",
@@ -2326,28 +2242,21 @@
 			"brand": "ADIDAS",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20541299002": {
 			"name": "Mini Pike Crystal Crossbody Bag",
 			"brand": "ALEXANDER WANG",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20541299001": {
 			"name": "Mini Pike Crystal Crossbody Bag",
 			"brand": "ALEXANDER WANG",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
-		},
-		"20495282001": {
-			"name": "Small Soft Feather-Trimmed Leather Shoulder Bag",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 2499,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20520495004": {
 			"name": "Bella Snakeskin-Embossed Leather Ankle Boots",
@@ -2355,13 +2264,6 @@
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
 			"lastSeen": "2026-12-05T17:33:40.412Z"
-		},
-		"20520496005": {
-			"name": "Bella Leather Ankle Boots",
-			"brand": "KHAITE",
-			"notifiedPrice": 1299,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
 		},
 		"20533865001": {
 			"name": "Waverly Jacquard Shoulder Bag",
@@ -2382,7 +2284,7 @@
 			"brand": "VALENTINO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516285002": {
 			"name": "Handball Spezial Shoes",
@@ -2396,7 +2298,7 @@
 			"brand": "ADIDAS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-01T12:36:10.233Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516411008": {
 			"name": "Handball Spezial Shoes",
@@ -2410,28 +2312,28 @@
 			"brand": "ADIDAS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-07T14:21:11.895Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516333002": {
 			"name": "Adistar Control 5 Shoes",
 			"brand": "ADIDAS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507865003": {
 			"name": "Estea Embellished Leather Slingback Sandals",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507864002": {
 			"name": "Estea Embellished Leather Slingback Sandals",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20488242001": {
 			"name": "Le Bambino Long Leather Bag",
@@ -2459,7 +2361,7 @@
 			"brand": "LOEWE",
 			"notifiedPrice": 3499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521706001": {
 			"name": "XS Le Pliage Xtra Leather Crossbody Pouch",
@@ -2473,28 +2375,28 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519131004": {
 			"name": "Tape Leather Ankle Boots",
 			"brand": "GIVENCHY",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513821001": {
 			"name": "Bon Bon Lurex Jacquard Clutch",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 2999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513822001": {
 			"name": "Bon Bon Clutch In Tortoiseshell Print",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 1999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503259005": {
 			"name": "Edge Leather Loafer Mules",
@@ -2515,7 +2417,7 @@
 			"brand": "LOEWE",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521687001": {
 			"name": "Large Le Pliage Xtra Patent Leather Shoulder Bag",
@@ -2536,28 +2438,28 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518139005": {
 			"name": "Flex Nylon Sneakers",
 			"brand": "TOTEME",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516337016": {
 			"name": "Denim Japan Shoes",
 			"brand": "ADIDAS",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-07T14:21:11.895Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20499884001": {
 			"name": "Nano Leather Bucket Bag",
 			"brand": "GIVENCHY",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516533009": {
 			"name": "Lory Leather Ankle Boots",
@@ -2571,7 +2473,7 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516534001": {
 			"name": "Ixia Pumps In Tortoiseshell Print",
@@ -2585,7 +2487,7 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516537010": {
 			"name": "Lova Metallic Leather Slide Sandals",
@@ -2606,14 +2508,14 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513448001": {
 			"name": "Cala Embroidered Shoulder Bag",
 			"brand": "LOEWE",
 			"notifiedPrice": 1999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515847001": {
 			"name": "Scene Leather Zip Wallet",
@@ -2622,26 +2524,19 @@
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
 			"lastSeen": "2026-12-11T10:40:45.470Z"
 		},
-		"20511910001": {
-			"name": "Dani Suede Shoulder Bag",
-			"brand": "STAUD",
-			"notifiedPrice": 299,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20511911001": {
 			"name": "Mini Dani Beaded Shoulder Bag",
 			"brand": "STAUD",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20511905001": {
 			"name": "Kelly Beaded Bag",
 			"brand": "STAUD",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20543074002": {
 			"name": "Bar Leather Mules",
@@ -2655,42 +2550,42 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20538193002": {
 			"name": "Leather Loafer Card Holder",
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506791005": {
 			"name": "Marlow Leather Thong Wedge Mules",
 			"brand": "KHAITE",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503261003": {
 			"name": "Emily Aqua Booties",
 			"brand": "LOEWE",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20485222001": {
 			"name": "Small Puzzle Panta Leather Bag",
 			"brand": "LOEWE",
 			"notifiedPrice": 3499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521761001": {
 			"name": "Longchamp Pocket Leather Card Case In Bandana Print",
 			"brand": "LONGCHAMP",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20489140001": {
 			"name": "Épure Leather Crossbody Bag",
@@ -2704,77 +2599,77 @@
 			"brand": "MAISON MARGIELA",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507886011": {
 			"name": "Dome Slash Leather Slingback Pumps",
 			"brand": "PROENZA SCHOULER",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507886002": {
 			"name": "Dome Slash Leather Slingback Pumps",
 			"brand": "PROENZA SCHOULER",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507888011": {
 			"name": "Whip Suede Loafers",
 			"brand": "PROENZA SCHOULER",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-13T08:15:12.267Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507888005": {
 			"name": "Whip Suede Loafers",
 			"brand": "PROENZA SCHOULER",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-13T08:15:12.267Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515486008": {
 			"name": "X-ALP Leather Sneakers",
 			"brand": "SALOMON",
 			"notifiedPrice": 149,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-11T10:40:45.470Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515490003": {
 			"name": "X-ALP LTR Sneakers",
 			"brand": "SALOMON",
 			"notifiedPrice": 149,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516551003": {
 			"name": "Margot Embellished Suede Ballet Flats",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513820001": {
 			"name": "Mini Satin Clutch",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20529451001": {
 			"name": "Leather Scene Wallet",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 199,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512986001": {
 			"name": "Clip Croc-Embossed Leather Shoulder Bag",
 			"brand": "TOTEME",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516287012": {
 			"name": "BW Army Decon Shoes",
@@ -2802,7 +2697,7 @@
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 2499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507162001": {
 			"name": "Gancini Leather Wallet In Floral Print",
@@ -2810,13 +2705,6 @@
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
 			"lastSeen": "2026-12-05T08:33:52.357Z"
-		},
-		"20507161001": {
-			"name": "Gancini Leather Wallet In Floral Print",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 499,
-			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
 		},
 		"20495279001": {
 			"name": "Mini Leather Clutch",
@@ -2851,14 +2739,14 @@
 			"brand": "SALOMON",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518141004": {
 			"name": "Slim Lizard-Embossed Leather Slide Sandals",
 			"brand": "TOTEME",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20499800003": {
 			"name": "Annet Metallic Leather Slide Sandals",
@@ -2872,21 +2760,21 @@
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512602001": {
 			"name": "Kisslock Suede Barrel Bag",
 			"brand": "COACH",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507152001": {
 			"name": "Mini Scarf-Trimmed Leather Bucket Bag",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 2499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516536006": {
 			"name": "Emeri Embellished Suede Thong Sandals",
@@ -2900,7 +2788,7 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20454813001": {
 			"name": "Audrey Suede Clutch",
@@ -2914,14 +2802,14 @@
 			"brand": "KHAITE",
 			"notifiedPrice": 1999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513437001": {
 			"name": "Large Verano Embroidered Canvas Tote Bag",
 			"brand": "LOEWE",
 			"notifiedPrice": 2499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20489189001": {
 			"name": "Large Le Pliage Original Shoulder Bag",
@@ -2935,21 +2823,21 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515821001": {
 			"name": "The Mini Wave Denim Top Handle Bag",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20453138001": {
 			"name": "The Small Cristina Leather Satchel",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516541007": {
 			"name": "Brigitte Suede Pumps",
@@ -2977,49 +2865,49 @@
 			"brand": "LOEWE",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521685001": {
 			"name": "Medium Le Pliage Xtra Patent Leather Shoulder Bag",
 			"brand": "LONGCHAMP",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521686001": {
 			"name": "Medium Le Pliage Xtra Patent Leather Shoulder Bag",
 			"brand": "LONGCHAMP",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20529446001": {
 			"name": "Babe City Tote In Suede",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515818001": {
 			"name": "The Dakota Suede Satchel",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518137005": {
 			"name": "Contour Lizard-Embossed Leather Slingback Pumps",
 			"brand": "TOTEME",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513816001": {
 			"name": "Bon Bon Satin Clutch",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20520497003": {
 			"name": "Bella Leather Knee-High Boots",
@@ -3040,14 +2928,14 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20510729003": {
 			"name": "Coeur Royal Leather Slingback Pumps",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20529447001": {
 			"name": "Micro Crossbody Sack Bag in Leopard Faux Fur",
@@ -3061,42 +2949,42 @@
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20515843001": {
 			"name": "Scene Leather Card Case",
 			"brand": "MARC JACOBS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20450890002": {
 			"name": "Belted Suede Bucket Bag",
 			"brand": "TOTEME",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20520500004": {
 			"name": "Liria Snakeskin-Embossed Leather Ankle-Strap Sandals",
 			"brand": "KHAITE",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20453068001": {
 			"name": "Elephant Leather Bag Charm",
 			"brand": "LOEWE",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20453069001": {
 			"name": "Panda Leather Bag Charm",
 			"brand": "LOEWE",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521693001": {
 			"name": "Le Pliage Xtra Leather Card Holder",
@@ -3117,28 +3005,28 @@
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512593001": {
 			"name": "Kisslock Leather Barrel Bag",
 			"brand": "COACH",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521682001": {
 			"name": "XL Le Pliage Energy Sling Bag",
 			"brand": "LONGCHAMP",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521681001": {
 			"name": "XL Le Pliage Energy Sling Bag",
 			"brand": "LONGCHAMP",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20489191001": {
 			"name": "Le Pliage Original Expandable Travel Bag",
@@ -3152,7 +3040,7 @@
 			"brand": "PROENZA SCHOULER",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516544006": {
 			"name": "Amel Croc-Embossed Leather Slingback Pumps",
@@ -3166,35 +3054,35 @@
 			"brand": "LOEWE",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507163001": {
 			"name": "Printed Bucket Bag",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20499796004": {
 			"name": "Marie A Velvet Mules",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20434438003": {
 			"name": "VLogo Leather Espadrille Wedge Sandals",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T13:17:43.243Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20512984001": {
 			"name": "T-Lock Leather Top Handle Bag",
 			"brand": "TOTEME",
 			"notifiedPrice": 1288,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20521664001": {
 			"name": "Le Pliage Basket Bag",
@@ -3229,14 +3117,14 @@
 			"brand": "CHLOÉ",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-26T22:39:34.269Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20488913003": {
 			"name": "Bing Crystal Jacquard Mules",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-26T22:39:34.269Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20513789003": {
 			"name": "Marley Leather Thong Sandals",
@@ -3313,7 +3201,7 @@
 			"brand": "TOTEME",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-27T04:37:05.100Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20487319009": {
 			"name": "Samba OG Leather Sneakers",
@@ -3327,21 +3215,21 @@
 			"brand": "ADIDAS",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-27T04:37:05.100Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516289003": {
 			"name": "BW Army Decon Shoes",
 			"brand": "ADIDAS",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-11-27T04:37:05.100Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516544003": {
 			"name": "Amel Croc-Embossed Leather Slingback Pumps",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-27T04:37:05.100Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506994003": {
 			"name": "Chloé Jelly Thong Sandal In Leopard Print",
@@ -3397,21 +3285,21 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20520503003": {
 			"name": "Liria Suede Ankle-Strap Sandals",
 			"brand": "KHAITE",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90485715001": {
 			"name": "Tarot Silk Scarf",
 			"brand": "BURBERRY",
 			"notifiedPrice": 460,
 			"notifiedAt": "2026-11-27T14:28:34.850Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517771003": {
 			"name": "Loafer Suede Mules",
@@ -3425,7 +3313,7 @@
 			"brand": "JW ANDERSON",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-27T23:01:44.934Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20520495006": {
 			"name": "Bella Snakeskin-Embossed Leather Ankle Boots",
@@ -3439,21 +3327,21 @@
 			"brand": "KHAITE",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-27T23:01:44.934Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503259003": {
 			"name": "Edge Leather Loafer Mules",
 			"brand": "LOEWE",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-27T23:01:44.934Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516533003": {
 			"name": "Lory Leather Ankle Boots",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-27T23:01:44.934Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507886013": {
 			"name": "Dome Slash Leather Slingback Pumps",
@@ -3502,7 +3390,7 @@
 			"brand": "LOEWE",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-27T23:01:44.934Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20503258003": {
 			"name": "Edge Leather Loafers",
@@ -3516,14 +3404,14 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-28T05:12:29.371Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516401003": {
 			"name": "BW Army Shoes",
 			"brand": "ADIDAS",
 			"notifiedPrice": 49,
 			"notifiedAt": "2026-11-30T01:39:48.938Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518142003": {
 			"name": "Sharp Woven Leather Pumps",
@@ -3546,40 +3434,33 @@
 			"notifiedAt": "2026-11-28T14:38:40.512Z",
 			"lastSeen": "2026-12-14T00:14:49.435Z"
 		},
-		"20519668003": {
-			"name": "Net Woven Slingback Sandals",
-			"brand": "JW ANDERSON",
-			"notifiedPrice": 499,
-			"notifiedAt": "2026-11-28T14:38:40.512Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20488914003": {
 			"name": "Diamond Light Flex Leather Lace Sneakers",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-28T14:38:40.512Z",
-			"lastSeen": "2026-12-11T10:40:45.470Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20499800001": {
 			"name": "Annet Metallic Leather Slide Sandals",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-28T14:38:40.512Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518142004": {
 			"name": "Sharp Woven Leather Pumps",
 			"brand": "TOTEME",
 			"notifiedPrice": 999,
 			"notifiedAt": "2026-11-28T14:38:40.512Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20506864003": {
 			"name": "Tabi Suede Pumps In Floral Print",
 			"brand": "MAISON MARGIELA",
 			"notifiedPrice": 1299,
 			"notifiedAt": "2026-11-28T14:38:40.512Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20417328001": {
 			"name": "Florida Exquisite Patent Leather Slide Sandals",
@@ -3587,13 +3468,6 @@
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-28T21:55:44.393Z",
 			"lastSeen": "2026-12-05T00:18:01.858Z"
-		},
-		"20465822001": {
-			"name": "Mini 14K Gold Mixed Chain Bracelet",
-			"brand": "EF COLLECTION",
-			"notifiedPrice": 599,
-			"notifiedAt": "2026-11-28T21:55:44.393Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
 		},
 		"20514973009": {
 			"name": "Stone Island x New Balance Furon 9 Soccer Shoes",
@@ -3607,7 +3481,7 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-11-28T21:55:44.393Z",
-			"lastSeen": "2026-12-09T01:07:39.688Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517772003": {
 			"name": "Suede And Leather Slippers",
@@ -3630,13 +3504,6 @@
 			"notifiedAt": "2026-11-29T02:42:55.532Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20454269003": {
-			"name": "Volley Leather Sneakers",
-			"brand": "VEJA",
-			"notifiedPrice": 59,
-			"notifiedAt": "2026-11-29T11:07:58.314Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20513788010": {
 			"name": "Leora Lurex Mary Jane Ballet Flats",
 			"brand": "STUART WEITZMAN",
@@ -3651,19 +3518,12 @@
 			"notifiedAt": "2026-11-29T19:37:37.545Z",
 			"lastSeen": "2026-12-04T08:26:58.414Z"
 		},
-		"20513960002": {
-			"name": "TF100 Sneakers",
-			"brand": "NEW BALANCE",
-			"notifiedPrice": 99,
-			"notifiedAt": "2026-11-29T19:37:37.545Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
-		},
 		"20516285003": {
 			"name": "Handball Spezial Shoes",
 			"brand": "ADIDAS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-29T19:37:37.545Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516389003": {
 			"name": "Handball Spezial Shoes",
@@ -3677,21 +3537,14 @@
 			"brand": "ADIDAS",
 			"notifiedPrice": 79,
 			"notifiedAt": "2026-11-29T19:37:37.545Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
-		},
-		"20515491005": {
-			"name": "XT-Whisper Void Sneakers",
-			"brand": "SALOMON",
-			"notifiedPrice": 129,
-			"notifiedAt": "2026-11-29T19:37:37.545Z",
-			"lastSeen": "2026-11-30T10:43:14.141Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20507862002": {
 			"name": "Lara Croc-Embossed Leather Pumps",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 599,
 			"notifiedAt": "2026-11-30T01:39:48.938Z",
-			"lastSeen": "2026-12-09T01:07:39.688Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20528594003": {
 			"name": "Madrid Big Buckle Leather Slide Sandals",
@@ -3713,13 +3566,6 @@
 			"notifiedPrice": 1253,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20394405001": {
-			"name": "Le Pliage Cosmetic Case",
-			"brand": "LONGCHAMP",
-			"notifiedPrice": 99,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20375839001": {
 			"name": "Anouk Lizard-Embossed Leather Clutch",
@@ -3959,13 +3805,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20527960003": {
-			"name": "Japan Sneakers In Pony Print",
-			"brand": "ADIDAS",
-			"notifiedPrice": 119,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20527963003": {
 			"name": "Japan Decon Metallic Sneakers",
 			"brand": "ADIDAS",
@@ -4022,13 +3861,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20490268011": {
-			"name": "adidas Originals x Song For The Mute Tokyo Sneakers",
-			"brand": "ADIDAS",
-			"notifiedPrice": 140,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20490267003": {
 			"name": "adidas Originals x Song For The Mute Tokyo Sneakers",
 			"brand": "ADIDAS",
@@ -4043,33 +3875,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20410798003": {
-			"name": "Handball Spezial Suede Sneakers",
-			"brand": "ADIDAS",
-			"notifiedPrice": 98,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20522720003": {
-			"name": "Ilaria Leather Over-The-Knee Boots",
-			"brand": "AEYDE",
-			"notifiedPrice": 1162,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20522718003": {
 			"name": "Henry Leather Knee-High Boots",
 			"brand": "AEYDE",
 			"notifiedPrice": 903,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20522719003": {
-			"name": "Medea Suede Knee-High Boots",
-			"brand": "AEYDE",
-			"notifiedPrice": 903,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20522715003": {
 			"name": "Baba Leather Ankle Boots",
@@ -4092,20 +3903,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20522707003": {
-			"name": "Helia Embossed Pumps",
-			"brand": "AEYDE",
-			"notifiedPrice": 448,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20522708003": {
-			"name": "Isidora Leather Mary Jane Pumps",
-			"brand": "AEYDE",
-			"notifiedPrice": 616,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20522702003": {
 			"name": "Onda Leather Pumps",
 			"brand": "AEYDE",
@@ -4119,27 +3916,6 @@
 			"notifiedPrice": 448,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20522704003": {
-			"name": "Aldous Leather Penny Loafers",
-			"brand": "AEYDE",
-			"notifiedPrice": 518,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20522705003": {
-			"name": "Aldous Suede Penny Loafers",
-			"brand": "AEYDE",
-			"notifiedPrice": 518,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20522701003": {
-			"name": "Moa Snakeskin-Embossed Leather Ballet Flats",
-			"brand": "AEYDE",
-			"notifiedPrice": 385,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20522706003": {
 			"name": "Nomi Ballet Flats",
@@ -4197,20 +3973,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20519655003": {
-			"name": "Invisible Leather And Plexi Slingback Pumps",
-			"brand": "ALAIA",
-			"notifiedPrice": 1505,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519656003": {
-			"name": "Invisible Leather And Plexi Slingback Pumps",
-			"brand": "ALAIA",
-			"notifiedPrice": 1505,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20519653003": {
 			"name": "Vienne Suede Ballet Flats",
 			"brand": "ALAIA",
@@ -4231,13 +3993,6 @@
 			"notifiedPrice": 1078,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20519657003": {
-			"name": "Fishnet Espadrille Flats",
-			"brand": "ALAIA",
-			"notifiedPrice": 994,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20519658003": {
 			"name": "Invisible Satin And Plexi Thong Sandals",
@@ -4287,13 +4042,6 @@
 			"notifiedPrice": 2660,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20527767001": {
-			"name": "Medium Le Teckel Flap Calf Hair Shoulder Bag",
-			"brand": "ALAÏA",
-			"notifiedPrice": 3570,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20527768001": {
 			"name": "Delta Leather Clutch",
@@ -4491,68 +4239,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20518163003": {
-			"name": "Wild Bloom Satin Ankle-Tie Pumps",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1540,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518164003": {
-			"name": "Wild Bloom Satin Mules",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1334,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518159002": {
-			"name": "Night Stars Suede Ankle-Tie Sandals",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1334,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518368003": {
-			"name": "Dynasty Snakeskin-Embossed Leather Slingback Pumps",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 973,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20518366006": {
 			"name": "Ce Soir Embellished Metallic Leather Slingback Sandals",
 			"brand": "AQUAZZURA",
 			"notifiedPrice": 1663,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20518160003": {
-			"name": "Papillon Metallic Leather Ankle-Tie Sandals",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1159,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518369003": {
-			"name": "Night Stars Metallic Leather Ankle-Tie Sandals",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1197,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518161002": {
-			"name": "Shear Mesh Suede Platform Sandals",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1271,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518162003": {
-			"name": "Shear Suede And Mesh Sandals",
-			"brand": "AQUAZZURA",
-			"notifiedPrice": 1197,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20518157003": {
 			"name": "Bow Tie Mesh Suede Pumps",
@@ -4610,20 +4302,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20519170003": {
-			"name": "HYPERSYNC™ Sneakers",
-			"brand": "ASICS",
-			"notifiedPrice": 112,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518120003": {
-			"name": "GEL-NYC 2.0 Sneakers",
-			"brand": "ASICS",
-			"notifiedPrice": 133,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20518112003": {
 			"name": "GEL-NYC 2.0 Sneakers",
 			"brand": "ASICS",
@@ -4652,20 +4330,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20518109003": {
-			"name": "GT-2160 Mesh Sneakers",
-			"brand": "ASICS",
-			"notifiedPrice": 119,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518110003": {
-			"name": "GEL-NYC Sneakers",
-			"brand": "ASICS",
-			"notifiedPrice": 126,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20514919003": {
 			"name": "GEL-KINETIC 2.0 Sneakers",
 			"brand": "ASICS",
@@ -4673,33 +4337,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20517778003": {
-			"name": "Gaeta Calf Hair Wedge Mules In Ocelot Print",
-			"brand": "BALENCIAGA",
-			"notifiedPrice": 945,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20517777003": {
 			"name": "Gaeta Velvet Wedge Mules",
 			"brand": "BALENCIAGA",
 			"notifiedPrice": 903,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20517779003": {
-			"name": "City Leather Mules",
-			"brand": "BALENCIAGA",
-			"notifiedPrice": 903,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517780003": {
-			"name": "City Leather Mules",
-			"brand": "BALENCIAGA",
-			"notifiedPrice": 903,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20516214003": {
 			"name": "Boston Clogs In Snakeskin Print",
@@ -4714,13 +4357,6 @@
 			"notifiedPrice": 154,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20516229003": {
-			"name": "Amsterdam Wrapped Suede Clogs",
-			"brand": "BIRKENSTOCK",
-			"notifiedPrice": 126,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20516230003": {
 			"name": "Arizona Croc-Embossed Leather Slide Sandals",
@@ -4890,27 +4526,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20535762002": {
-			"name": "Azelan Leather Ankle Boots",
-			"brand": "CHLOE",
-			"notifiedPrice": 1544,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519877003": {
-			"name": "Chloé Kick Leather Sneakers",
-			"brand": "CHLOE",
-			"notifiedPrice": 732,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519879003": {
-			"name": "Zia Embellished Metallic Leather Sandals",
-			"brand": "CHLOE",
-			"notifiedPrice": 1099,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20521508001": {
 			"name": "Chloé Clover Canvas Tote Bag",
 			"brand": "CHLOE",
@@ -4980,34 +4595,6 @@
 			"notifiedPrice": 914,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20535761003": {
-			"name": "Azelan Leather Knee-High Boots",
-			"brand": "CHLOÉ",
-			"notifiedPrice": 1820,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519881003": {
-			"name": "Junie Studded Leather Mules",
-			"brand": "CHLOÉ",
-			"notifiedPrice": 1145,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519880003": {
-			"name": "Junie Studded Leather Ankle Boots",
-			"brand": "CHLOÉ",
-			"notifiedPrice": 1236,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519883003": {
-			"name": "Chloé Sand Leather Espadrille Wedge Sandals",
-			"brand": "CHLOÉ",
-			"notifiedPrice": 1008,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20521513001": {
 			"name": "Mini Marcie Suede Shoulder Bag",
@@ -5114,13 +4701,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20533875001": {
-			"name": "Demi Suede Shoulder Bag",
-			"brand": "COACH",
-			"notifiedPrice": 217,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20533866001": {
 			"name": "Kisslock 30 Leather Frame Bag",
 			"brand": "COACH",
@@ -5177,13 +4757,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20518806001": {
-			"name": "Empire 34 Leather Carryall Bag",
-			"brand": "COACH",
-			"notifiedPrice": 406,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20518808001": {
 			"name": "Ducky Shearling Bag Charm",
 			"brand": "COACH",
@@ -5205,13 +4778,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20532964001": {
-			"name": "Tabby 26 Leather Shoulder Bag",
-			"brand": "COACH",
-			"notifiedPrice": 406,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20518798001": {
 			"name": "Tabby 26 Leather Shoulder Bag",
 			"brand": "COACH",
@@ -5225,13 +4791,6 @@
 			"notifiedPrice": 406,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20532966001": {
-			"name": "Tabby 36 Suede Shoulder Bag",
-			"brand": "COACH",
-			"notifiedPrice": 595,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20518802001": {
 			"name": "Suede Barrel Bag",
@@ -5275,13 +4834,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20503836001": {
-			"name": "Tabby 36 Leather Shoulder Bag",
-			"brand": "COACH",
-			"notifiedPrice": 595,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20503824001": {
 			"name": "Tabby 26 Quilted Leather Shoulder Bag",
 			"brand": "COACH",
@@ -5302,13 +4854,6 @@
 			"notifiedPrice": 84,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20498429001": {
-			"name": "New York Leather Flap Shoulder Bag",
-			"brand": "COACH",
-			"notifiedPrice": 280,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20498434001": {
 			"name": "New York Leather Billfold Wallet",
@@ -5373,13 +4918,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20543640003": {
-			"name": "City Leather Knee-High Boots",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 753,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20543635003": {
 			"name": "Parker Ankle Boots",
 			"brand": "CULT GAIA",
@@ -5393,34 +4931,6 @@
 			"notifiedPrice": 658,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20543636003": {
-			"name": "Jasmin Studded Leather Mules",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 567,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518244003": {
-			"name": "Luca Leather Mules",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 434,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518245003": {
-			"name": "Sage Beaded-Heel Leather Mules",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 623,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518247003": {
-			"name": "Valoria Leather Mules",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 567,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20529470001": {
 			"name": "Mini Solene Shearling Top Handle Bag",
@@ -5463,13 +4973,6 @@
 			"notifiedPrice": 497,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20510780001": {
-			"name": "Althea Wood Clutch",
-			"brand": "CULT GAIA",
-			"notifiedPrice": 497,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20510779001": {
 			"name": "Jaala Beaded Fringe Crossbody Bag",
@@ -5534,34 +5037,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20478756003": {
-			"name": "The Small Stockholm Bowling Bag",
-			"brand": "DEMELLIER",
-			"notifiedPrice": 518,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20478756002": {
-			"name": "The Small Stockholm Bowling Bag",
-			"brand": "DEMELLIER",
-			"notifiedPrice": 518,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20526919001": {
-			"name": "The Stockholm Shoulder Bag",
-			"brand": "DEMELLIER",
-			"notifiedPrice": 592,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20479457002": {
-			"name": "The Sienna Leather Saddle Bag",
-			"brand": "DEMELLIER",
-			"notifiedPrice": 553,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20528092001": {
 			"name": "The New York Leather Crossbody Bag",
 			"brand": "DEMELLIER",
@@ -5618,27 +5093,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20529404003": {
-			"name": "Buckled Leather Boots",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 1624,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20529402003": {
-			"name": "Patchwork Sneakers",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 917,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20529405002": {
-			"name": "Embellished Leather Loafers",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 2034,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20529403003": {
 			"name": "Pony Hair Loafers",
 			"brand": "DRIES VAN NOTEN",
@@ -5653,34 +5107,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20517812003": {
-			"name": "Snakeskin-Embossed Leather Penny Loafers",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 1012,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517811003": {
-			"name": "Embellished Mesh Slingback Flats",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 1218,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517813003": {
-			"name": "Moire Velvet Mules",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 1054,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517814003": {
-			"name": "Leather Wedge Ankle Boots",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 1488,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20517810003": {
 			"name": "Suede Sneakers",
 			"brand": "DRIES VAN NOTEN",
@@ -5694,13 +5120,6 @@
 			"notifiedPrice": 690,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20525325001": {
-			"name": "Small Scarf Tote Bag",
-			"brand": "DRIES VAN NOTEN",
-			"notifiedPrice": 627,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20525323001": {
 			"name": "Small Blossom Embroidered Clutch",
@@ -5758,13 +5177,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20524948003": {
-			"name": "Dolie Embellished Satin Pumps",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 1351,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20524947003": {
 			"name": "Jasir Metallic Leather Wedge Mules",
 			"brand": "FERRAGAMO",
@@ -5779,13 +5191,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20507867003": {
-			"name": "Maryan Leather Loafers",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 833,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20507866003": {
 			"name": "Maryan Leather Loafers",
 			"brand": "FERRAGAMO",
@@ -5793,33 +5198,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20507857003": {
-			"name": "Elizia Leather Ankle Boots",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 1232,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20507856003": {
 			"name": "Zakia Leather Knee-High Boots",
 			"brand": "FERRAGAMO",
 			"notifiedPrice": 1778,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20507861003": {
-			"name": "Sara Croc-Embossed Slingback Pumps",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 896,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20507863003": {
-			"name": "Roxy Metallic Leather Sandals",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 896,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20507860003": {
 			"name": "Metallic Leather Mules",
@@ -5897,13 +5281,6 @@
 			"notifiedPrice": 2548,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20507154001": {
-			"name": "Hug Leather Baguette",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 2240,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20507155001": {
 			"name": "Hug Leather Baguette",
@@ -6052,13 +5429,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20143185001": {
-			"name": "Wool Gancini Scarf",
-			"brand": "FERRAGAMO",
-			"notifiedPrice": 368,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20510555001": {
 			"name": "Mini Beaded Shoulder Bag In Floral Print",
 			"brand": "GANNI",
@@ -6157,48 +5527,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20535490003": {
-			"name": "Sofia Leather Pumps",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 966,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20535493003": {
-			"name": "Feather-Trimmed Satin Mules",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1225,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20535491003": {
-			"name": "Fenice Feather-Trimmed Satin Slingback Sandals",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 2065,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20535494003": {
-			"name": "Sofia Satin Slingback Pumps",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1064,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20535492003": {
-			"name": "Suede Knee-High Boots",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 2002,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517803003": {
-			"name": "Suede-Trimmed Organza Slingback Pumps",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 945,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20517801003": {
 			"name": "Joelle Suede Ankle Boots",
 			"brand": "GIANVITO ROSSI",
@@ -6212,13 +5540,6 @@
 			"notifiedPrice": 1323,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20519204014": {
-			"name": "Rania Crystal Mesh And Metallic Leather Mules",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1323,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20519204003": {
 			"name": "Rania Crystal Mesh And Metallic Leather Mules",
@@ -6234,34 +5555,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20517804003": {
-			"name": "Jungle Mamba Leather Ankle-Wrap Pumps",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1099,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517798003": {
-			"name": "Sabrina Suede Platform Sandals",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1057,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517799003": {
-			"name": "Muse Metallic Leather Slingback Sandals",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1166,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20517800003": {
-			"name": "Jungle Mamba Leather Ankle Boots",
-			"brand": "GIANVITO ROSSI",
-			"notifiedPrice": 1656,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20070187002": {
 			"name": "Gianvito 85 Suede Pumps In Leopard Print",
 			"brand": "GIANVITO ROSSI",
@@ -6275,34 +5568,6 @@
 			"notifiedPrice": 954,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20526829003": {
-			"name": "Pointy Patent Leather Pumps",
-			"brand": "GIVENCHY",
-			"notifiedPrice": 954,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20526828003": {
-			"name": "Pinch Leather Loafers",
-			"brand": "GIVENCHY",
-			"notifiedPrice": 1050,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519106003": {
-			"name": "Clog Raffia Platform Sandals",
-			"brand": "GIVENCHY",
-			"notifiedPrice": 1120,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519123003": {
-			"name": "Label Leather Loafers",
-			"brand": "GIVENCHY",
-			"notifiedPrice": 983,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20519105003": {
 			"name": "Tape Raffia Mules",
@@ -6563,13 +5828,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20516542003": {
-			"name": "Suede Eliot Ankle Boot",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 1117,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20516550003": {
 			"name": "Leather Eliot Ankle Boot",
 			"brand": "JIMMY CHOO",
@@ -6584,13 +5842,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20516552003": {
-			"name": "Jenn Suede Slingback Sandals",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 823,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20516553003": {
 			"name": "Jenn Metallic Leather Slingback Sandals",
 			"brand": "JIMMY CHOO",
@@ -6598,54 +5849,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20516532003": {
-			"name": "Veles Crochet Knit Sneakers",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 805,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20516549003": {
-			"name": "Veles Crochet Knit Sneakers",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 805,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20516539003": {
-			"name": "Glace Wedge Mules In Tortoiseshell Print",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 1628,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20240285003": {
-			"name": "Saeda Glitter Pumps With Crystal Ankle Strap",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 963,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20522240002": {
 			"name": "Aurelie Pearl-Embellished Lace d'Orsay Pumps",
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 1103,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20522238010": {
-			"name": "Sacaria Pearl-Embellished Leather Sandals",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 875,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20488897003": {
-			"name": "Azia Metallic Leather Sandals",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 1033,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20488896003": {
 			"name": "Heloise Satin Platform Sandals",
@@ -6667,41 +5876,6 @@
 			"notifiedPrice": 875,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20488902003": {
-			"name": "Isa Croc-Embossed Leather Slingback Pumps",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 1033,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20449243003": {
-			"name": "Ixia Suede Pumps",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 1033,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20449244003": {
-			"name": "Heloise Suede Platform Sandals",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 998,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20449240003": {
-			"name": "Isa Leather Slingback Pumps",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 963,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20329774003": {
-			"name": "Heloise Metallic Leather Platform Sandals",
-			"brand": "JIMMY CHOO",
-			"notifiedPrice": 945,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20513819001": {
 			"name": "Zandra Beaded Suede Clutch",
@@ -6738,34 +5912,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20537464003": {
-			"name": "Strike Suede Mules",
-			"brand": "JUDE",
-			"notifiedPrice": 623,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20537461003": {
-			"name": "Edita Suede Knee-High Boots",
-			"brand": "JUDE",
-			"notifiedPrice": 1050,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20537462003": {
-			"name": "Haze Leather Knee-High Boots",
-			"brand": "JUDE",
-			"notifiedPrice": 1050,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20537463003": {
-			"name": "Luna Leather Ankle Boots",
-			"brand": "JUDE",
-			"notifiedPrice": 826,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20537465003": {
 			"name": "Fame Leather Pumps",
 			"brand": "JUDE",
@@ -6786,13 +5932,6 @@
 			"notifiedPrice": 746,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20537397003": {
-			"name": "Jerry Croc-Embossed Leather Pumps",
-			"brand": "JUDE",
-			"notifiedPrice": 606,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20537395002": {
 			"name": "Cave Leather Mid-Calf Boots",
@@ -6815,26 +5954,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20537399003": {
-			"name": "Cave Leather Mules",
-			"brand": "JUDE",
-			"notifiedPrice": 501,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20537400003": {
 			"name": "Date Leather Mules",
 			"brand": "JUDE",
 			"notifiedPrice": 567,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20537401003": {
-			"name": "Date Leather Mules",
-			"brand": "JUDE",
-			"notifiedPrice": 567,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20494038002": {
 			"name": "Poppy Basket Bag",
@@ -6857,26 +5982,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20561388002": {
-			"name": "Nevada Leather Ankle Boots",
-			"brand": "KHAITE",
-			"notifiedPrice": 1610,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20520491003": {
 			"name": "Nevada Leather Ankle Boots",
 			"brand": "KHAITE",
 			"notifiedPrice": 1610,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20561389003": {
-			"name": "Clive Leather Boots",
-			"brand": "KHAITE",
-			"notifiedPrice": 1680,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20518417002": {
 			"name": "Sybil Leather Ankle Boots",
@@ -6898,13 +6009,6 @@
 			"notifiedPrice": 1330,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20520493002": {
-			"name": "Colt Leather Ankle Boots",
-			"brand": "KHAITE",
-			"notifiedPrice": 1400,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20483156003": {
 			"name": "Nevada Python-Embossed And Leather Ankle Boots",
@@ -7172,13 +6276,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20556292003": {
-			"name": "Camille Leather Wedge Boots",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 886,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20519930003": {
 			"name": "Babouche Snakeskin-Embossed Leather Pumps",
 			"brand": "LE MONDE BERYL",
@@ -7186,47 +6283,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20519931002": {
-			"name": "Babouche Suede Pumps",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 588,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519935003": {
-			"name": "Rio Snakeskin-Embossed Leather Sandals",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 697,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519932003": {
-			"name": "Luca Leather Wedge Mules",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 690,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20519929003": {
-			"name": "Claudia Leather Mary Jane Ballet Flats",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 637,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20519934003": {
 			"name": "Classic Regency Snakeskin-Embossed Leather Slippers",
 			"brand": "LE MONDE BERYL",
 			"notifiedPrice": 585,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20519933003": {
-			"name": "Petra Leather Mules",
-			"brand": "LE MONDE BERYL",
-			"notifiedPrice": 697,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20489314002": {
 			"name": "Quiver Clip Suede Sling Bag",
@@ -7354,13 +6416,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20506865008": {
-			"name": "Tabi Leather Pumps",
-			"brand": "MAISON MARGIELA",
-			"notifiedPrice": 1096,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20483895020": {
 			"name": "Tabi Leather Ballerina Flats",
 			"brand": "MAISON MARGIELA",
@@ -7375,33 +6430,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20518238003": {
-			"name": "Heel-Less Leather Mules",
-			"brand": "MAISON MARGIELA",
-			"notifiedPrice": 1575,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20277235017": {
 			"name": "Tabi Leather Ankle Boots",
 			"brand": "MAISON MARGIELA",
 			"notifiedPrice": 1418,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20532694003": {
-			"name": "Replica Soft Leather Sneakers",
-			"brand": "MAISON MARGIELA",
-			"notifiedPrice": 907,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506863002": {
-			"name": "Heel-Less Leather Western Boots",
-			"brand": "MAISON MARGIELA",
-			"notifiedPrice": 2265,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20535096001": {
 			"name": "Leather Blade Cover",
@@ -7431,20 +6465,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20532856003": {
-			"name": "Vivecal Leather Ankle Boots",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1383,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20532857003": {
-			"name": "Zutolsi Slingback Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1103,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20532859003": {
 			"name": "Ters Suede And Patent Leather Ankle Boots",
 			"brand": "MANOLO BLAHNIK",
@@ -7466,34 +6486,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20532854003": {
-			"name": "Soria Leather And Suede Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1138,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20532855002": {
-			"name": "Chungasan Leather Slingback Sandals",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1215,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20532853003": {
-			"name": "Campariba Suede Mary Jane Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 942,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506850003": {
-			"name": "Alexa Slingback Pumps In Gingham Print",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1015,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20506849003": {
 			"name": "Grellanu Leather Mules",
 			"brand": "MANOLO BLAHNIK",
@@ -7514,48 +6506,6 @@
 			"notifiedPrice": 1047,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20506855003": {
-			"name": "Mayslibi Raffia Slingback Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 998,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506852003": {
-			"name": "Sakobay Crystal-Embellished Satin Mules",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1383,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506856003": {
-			"name": "Maylurabi Raffia Slingback Flats",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 942,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506857003": {
-			"name": "Jadara Mules In Gingham Print",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 837,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20506851003": {
-			"name": "Bottayon Satin Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 1257,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20338911058": {
-			"name": "Maysli Suede Slingback Pumps",
-			"brand": "MANOLO BLAHNIK",
-			"notifiedPrice": 956,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20529442001": {
 			"name": "Medium Tote Bag In Leopard Faux Fur",
@@ -7802,13 +6752,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20535258001": {
-			"name": "Mini Lutece Leather Satchel",
-			"brand": "MICHINO PARIS",
-			"notifiedPrice": 1463,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20535259001": {
 			"name": "Mini Lutece Leather Satchel",
 			"brand": "MICHINO PARIS",
@@ -7851,27 +6794,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20520844003": {
-			"name": "Plume Mesh Sneakers",
-			"brand": "MIU MIU",
-			"notifiedPrice": 903,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20520844017": {
-			"name": "Plume Mesh Sneakers",
-			"brand": "MIU MIU",
-			"notifiedPrice": 903,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20507747003": {
-			"name": "Woven Leather Mary Jane Ballerina Flats",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1435,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20493114003": {
 			"name": "Woven Leather Ballerina Flats",
 			"brand": "MIU MIU",
@@ -7879,61 +6801,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20507748003": {
-			"name": "Woven Leather Ankle-Strap Pumps",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1750,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20493112003": {
-			"name": "Embellished Drill Sneakers",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1064,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20493115003": {
-			"name": "Embellished Drill Mary Jane Ballerina Flats",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1204,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20493008003": {
 			"name": "Brushed Leather Slingback Loafers",
 			"brand": "MIU MIU",
 			"notifiedPrice": 1183,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20493012003": {
-			"name": "Plume Satin Sneakers",
-			"brand": "MIU MIU",
-			"notifiedPrice": 945,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20493010003": {
-			"name": "Mesh Boat Shoes",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1029,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20462239027": {
-			"name": "Leather Sneakers With Buckle",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1155,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20462239003": {
-			"name": "Leather Sneakers With Buckle",
-			"brand": "MIU MIU",
-			"notifiedPrice": 1155,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20523491001": {
 			"name": "Medium Cosmetic Case",
@@ -8047,13 +6920,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20512641001": {
-			"name": "Metro Accordion Cosmetic Bag",
-			"brand": "MZ WALLACE",
-			"notifiedPrice": 122,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20485640001": {
 			"name": "Mini Crosby II Crossbody Bag",
 			"brand": "MZ WALLACE",
@@ -8067,13 +6933,6 @@
 			"notifiedPrice": 247,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20289379001": {
-			"name": "Medium Metro Tote Deluxe Bag",
-			"brand": "MZ WALLACE",
-			"notifiedPrice": 247,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20426733007": {
 			"name": "Medium St. Barths Neoprene Tote Bag",
@@ -8313,20 +7172,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20513079001": {
-			"name": "Moon OG Nylon And Leather Sneakers",
-			"brand": "NIKE",
-			"notifiedPrice": 95,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20513033003": {
-			"name": "Zoom Vomero 5 Sneakers",
-			"brand": "NIKE",
-			"notifiedPrice": 147,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20480165003": {
 			"name": "Zoom Vomero 5 Sneakers",
 			"brand": "NIKE",
@@ -8543,13 +7388,6 @@
 			"notifiedPrice": 13,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20513355001": {
-			"name": "Multi Beaded Charm",
-			"brand": "ONE OF A KIND",
-			"notifiedPrice": 25,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20513348001": {
 			"name": "Mushroom Charm",
@@ -8866,13 +7704,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20397927018": {
-			"name": "Galaxy Nylon And Leather Puffer Boots",
-			"brand": "PAJAR",
-			"notifiedPrice": 140,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20522052001": {
 			"name": "Bellport Suede Satchel",
 			"brand": "POLO RALPH LAUREN",
@@ -8949,13 +7780,6 @@
 			"notifiedPrice": 720,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20485671001": {
-			"name": "Large Polo ID Leather Shoulder Bag",
-			"brand": "POLO RALPH LAUREN",
-			"notifiedPrice": 720,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20522047001": {
 			"name": "Medium Polo ID Leather Shoulder Bag",
@@ -9034,13 +7858,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20485677001": {
-			"name": "Large Polo ID Suede Shoulder Bag",
-			"brand": "POLO RALPH LAUREN",
-			"notifiedPrice": 770,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20522043001": {
 			"name": "Bear Suede Bag Charm",
 			"brand": "POLO RALPH LAUREN",
@@ -9055,47 +7872,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20545096016": {
-			"name": "Slash Leather Loafer Pumps",
-			"brand": "PROENZA SCHOULER",
-			"notifiedPrice": 956,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20545096003": {
-			"name": "Slash Leather Loafer Pumps",
-			"brand": "PROENZA SCHOULER",
-			"notifiedPrice": 956,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20507887003": {
-			"name": "Bronco Grommet Knee-High Boots",
-			"brand": "PROENZA SCHOULER",
-			"notifiedPrice": 1456,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20454302001": {
 			"name": "Valera Shoulder Bag",
 			"brand": "RAINS",
 			"notifiedPrice": 116,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20518171003": {
-			"name": "Cleo Metallic Leather Platform Sandals",
-			"brand": "RENE CAOVILLA",
-			"notifiedPrice": 1260,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20518173003": {
-			"name": "Allura Embellished Mesh Slingback Pumps",
-			"brand": "RENE CAOVILLA",
-			"notifiedPrice": 1512,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20518172003": {
 			"name": "Cleo Crystal Satin Sandals",
@@ -9110,13 +7892,6 @@
 			"notifiedPrice": 1418,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20483878003": {
-			"name": "Cleo Metallic Leather Sandals",
-			"brand": "RENE CAOVILLA",
-			"notifiedPrice": 1218,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20511946001": {
 			"name": "Belle Vivier Suede Clutch",
@@ -9188,13 +7963,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20519674003": {
-			"name": "Forme50 Calf Hair Pumps In Zebra Print",
-			"brand": "SALONDEJU",
-			"notifiedPrice": 431,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20519675003": {
 			"name": "Riye Suede Ankle Boots",
 			"brand": "SALONDEJU",
@@ -9202,40 +7970,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20519676003": {
-			"name": "Plain Ankle Boots",
-			"brand": "SALONDEJU",
-			"notifiedPrice": 406,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20546617003": {
 			"name": "Emmett Leather Boots",
 			"brand": "STAUD",
 			"notifiedPrice": 522,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20546615003": {
-			"name": "Monty Leather Western Boots",
-			"brand": "STAUD",
-			"notifiedPrice": 522,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20546616003": {
-			"name": "Monty Suede Western Boots",
-			"brand": "STAUD",
-			"notifiedPrice": 522,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20546614003": {
-			"name": "Miles Suede Zip Ankle Boots",
-			"brand": "STAUD",
-			"notifiedPrice": 469,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20453188014": {
 			"name": "Wally Leather Knee-High Boots",
@@ -9285,13 +8025,6 @@
 			"notifiedPrice": 403,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20520880003": {
-			"name": "Wally Suede Ankle Boots",
-			"brand": "STAUD",
-			"notifiedPrice": 403,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20520882002": {
 			"name": "Brooklyn Leather Knee-High Boots",
@@ -9545,13 +8278,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20514829001": {
-			"name": "Sway Leather Shoulder Bag",
-			"brand": "STRATHBERRY",
-			"notifiedPrice": 511,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20514826001": {
 			"name": "Stylist Sequin And Leather Crossbody Bag",
 			"brand": "STRATHBERRY",
@@ -9657,13 +8383,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20514820001": {
-			"name": "Kite Leather Tote Bag",
-			"brand": "STRATHBERRY",
-			"notifiedPrice": 812,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20514818001": {
 			"name": "Maxi Kite Suede Shoulder Bag",
 			"brand": "STRATHBERRY",
@@ -9727,13 +8446,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20451682001": {
-			"name": "Mosaic Leather Trifold Wallet",
-			"brand": "STRATHBERRY",
-			"notifiedPrice": 266,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20514824001": {
 			"name": "Small Corda Leather Zip Wallet",
 			"brand": "STRATHBERRY",
@@ -9769,13 +8481,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20560774002": {
-			"name": "Stuart Power Suede Ankle Boots",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 557,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20560775003": {
 			"name": "Stuart Power Leather Knee-High Boots",
 			"brand": "STUART WEITZMAN",
@@ -9804,13 +8509,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20540517003": {
-			"name": "Stassi Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 508,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20540511003": {
 			"name": "Spencer Suede Penny Loafers",
 			"brand": "STUART WEITZMAN",
@@ -9832,47 +8530,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20540514003": {
-			"name": "Ren Suede Ankle Boots",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 595,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20540515003": {
 			"name": "Mulberry Ankle Boots",
 			"brand": "STUART WEITZMAN",
 			"notifiedPrice": 595,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20546973003": {
-			"name": "Stassi Suede Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 438,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20546974003": {
-			"name": "Stassi Croc-Embossed Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 473,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20546975002": {
-			"name": "Stuart Power Suede Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 438,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20546977002": {
-			"name": "Babette Patent Leather Mary Jane Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 438,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20546971023": {
 			"name": "Nia Ballet Flats",
@@ -9888,20 +8551,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20530415003": {
-			"name": "Baby Babette Croc-Embossed Slingback Thong Sandals",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 473,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20530420003": {
-			"name": "Dayna Suede Platform Mules",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 455,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20530418003": {
 			"name": "Stuart Power Suede Mules",
 			"brand": "STUART WEITZMAN",
@@ -9915,20 +8564,6 @@
 			"notifiedPrice": 473,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20530417003": {
-			"name": "Stassi Leather Slingback Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 455,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20490420010": {
-			"name": "Stuart Power Leather Pumps",
-			"brand": "STUART WEITZMAN",
-			"notifiedPrice": 438,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20496293002": {
 			"name": "Georgica Raffia Tote Bag",
@@ -9951,20 +8586,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20543076003": {
-			"name": "Suede Ankle Boots",
-			"brand": "TOTEME",
-			"notifiedPrice": 938,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20543078003": {
-			"name": "Sharp Pony Hair Pumps In Zebra Print",
-			"brand": "TOTEME",
-			"notifiedPrice": 882,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20543075003": {
 			"name": "Slip Pony Hair Ballet Flats In Zebra Print",
 			"brand": "TOTEME",
@@ -9979,26 +8600,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20543073003": {
-			"name": "Leather Over-The-Knee Boots",
-			"brand": "TOTEME",
-			"notifiedPrice": 1582,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20518134003": {
 			"name": "Slip Leather Ballet Flats",
 			"brand": "TOTEME",
 			"notifiedPrice": 609,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20518140003": {
-			"name": "Slim Lizard-Embossed Leather Mules",
-			"brand": "TOTEME",
-			"notifiedPrice": 490,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20518135003": {
 			"name": "Slip Patent Leather Ballet Flats",
@@ -10084,54 +8691,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20499795027": {
-			"name": "Révélé Suede Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1008,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20499795018": {
-			"name": "Révélé Suede Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1008,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20499795010": {
-			"name": "Révélé Suede Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1008,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20510721003": {
 			"name": "Coeur Royal Metallic Leather Platform Sandals",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 1232,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20510718003": {
-			"name": "Rockstud Metallic Leather Sandals",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1050,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20510730003": {
-			"name": "VLogo Lace Slingback Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1085,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20510727003": {
-			"name": "VLogo Leather Knee-High Boots",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1736,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20510720003": {
 			"name": "Coeur Royal Leather Slingback Sandals",
@@ -10161,33 +8726,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20510719003": {
-			"name": "VLogo Patent Leather Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1085,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20510726003": {
-			"name": "Rockstud Leather Sandals",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1085,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20510723003": {
 			"name": "VLogo Embossed Leather Ballet Flats",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 868,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20510717003": {
-			"name": "Rockstud Metallic Leather Ankle-Strap Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1141,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20510722003": {
 			"name": "Fawcette Leather Ankle Boots",
@@ -10196,47 +8740,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20499790003": {
-			"name": "Rockstud Leather Ankle-Strap Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1267,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20499791003": {
-			"name": "Rockstud Leather Ankle-Strap Pumps",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1267,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20499801003": {
 			"name": "VLogo Patent Leather Slingback Pumps",
 			"brand": "VALENTINO GARAVANI",
 			"notifiedPrice": 1085,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20499793003": {
-			"name": "VLogo Crochet Espadrille Wedge Sandals",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1085,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20499799003": {
-			"name": "Annet Metallic Leather Sandals",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1008,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20499798003": {
-			"name": "VLogo Metallic Leather Ballet Flats",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 868,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20508952001": {
 			"name": "Small Rockstud Spike Patchwork Suede Shoulder Bag",
@@ -10265,13 +8774,6 @@
 			"notifiedPrice": 1939,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20508954001": {
-			"name": "Small Sequin Clutch",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 3437,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20508969001": {
 			"name": "Rockstud Suede Pouch",
@@ -10448,13 +8950,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20498375001": {
-			"name": "DeVain Floral Jacquard Lurex Shoulder Bag",
-			"brand": "VALENTINO GARAVANI",
-			"notifiedPrice": 1855,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20498376001": {
 			"name": "DeVain Metallic Leather Shoulder Bag",
 			"brand": "VALENTINO GARAVANI",
@@ -10468,13 +8963,6 @@
 			"notifiedPrice": 1624,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20528088003": {
-			"name": "Panenka Metallic Leather Sneakers",
-			"brand": "VEJA",
-			"notifiedPrice": 147,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20528087003": {
 			"name": "Panenka Suede Sneakers",
@@ -10490,20 +8978,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20501453003": {
-			"name": "GT Nolyn Sneakers",
-			"brand": "VEJA",
-			"notifiedPrice": 154,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20501454003": {
-			"name": "GT Nolyn Sneakers",
-			"brand": "VEJA",
-			"notifiedPrice": 154,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20501451003": {
 			"name": "GT Suede Sneakers",
 			"brand": "VEJA",
@@ -10511,47 +8985,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20501452003": {
-			"name": "GT Suede Sneakers",
-			"brand": "VEJA",
-			"notifiedPrice": 154,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20541726003": {
 			"name": "Penny Shearling-Trimmed Suede Loafers",
 			"brand": "VERONICA BEARD",
 			"notifiedPrice": 427,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20545836003": {
-			"name": "Luciana Calf Hair Slingback Pumps In Zebra Print",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 427,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20545833003": {
-			"name": "Tia Suede Mules",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20545834003": {
-			"name": "Narcisa Crystal-Embellished Suede Mules",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20545831003": {
-			"name": "Prilla Suede Loafers",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20545829002": {
 			"name": "Lisa Suede Ankle Boots",
@@ -10566,34 +9005,6 @@
 			"notifiedPrice": 469,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20545830013": {
-			"name": "Penrose Suede And Nylon Sneakers",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 280,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20545832003": {
-			"name": "Nicoline Suede Sneaker Mules",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 280,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20541725003": {
-			"name": "Rochelle Snakeskin-Embossed Leather Mules",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20550775003": {
-			"name": "Luciana Suede Slingback Pumps",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20550776003": {
 			"name": "Luciana Suede Slingback Pumps",
@@ -10623,13 +9034,6 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20541721003": {
-			"name": "Penny Suede Loafers",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20541723003": {
 			"name": "Penrose Velvet Sneakers",
 			"brand": "VERONICA BEARD",
@@ -10637,40 +9041,12 @@
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
 		},
-		"20524434003": {
-			"name": "Lenora Suede Slingback Pumps",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20524436003": {
-			"name": "Pamela Leather Slingback Pumps",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
-		"20524437003": {
-			"name": "Talon Calf Hair Slingback Sandals In Zebra Print",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 375,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
-		},
 		"20524432003": {
 			"name": "Prilla Leather Loafers",
 			"brand": "VERONICA BEARD",
 			"notifiedPrice": 375,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20524435003": {
-			"name": "Natalia Suede Sneakers",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 315,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20517678001": {
 			"name": "Dash Leather Saddle Bag",
@@ -10727,13 +9103,6 @@
 			"notifiedPrice": 438,
 			"notifiedAt": "2026-11-30T10:43:16.224Z",
 			"lastSeen": "2026-11-30T23:46:47.133Z"
-		},
-		"20506928001": {
-			"name": "Anchor Leather Clutch",
-			"brand": "VERONICA BEARD",
-			"notifiedPrice": 333,
-			"notifiedAt": "2026-11-30T10:43:16.224Z",
-			"lastSeen": "2026-11-30T10:43:16.224Z"
 		},
 		"20517681001": {
 			"name": "Prism Leather Shoulder Bag",
@@ -10908,7 +9277,7 @@
 			"brand": "JIMMY CHOO",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-11-30T23:46:49.458Z",
-			"lastSeen": "2026-12-13T08:15:12.267Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20518141003": {
 			"name": "Slim Lizard-Embossed Leather Slide Sandals",
@@ -12154,7 +10523,7 @@
 			"brand": "CHLOÉ",
 			"notifiedPrice": 299,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20496198006": {
 			"name": "Spark Satin Thong Sandals",
@@ -12182,7 +10551,7 @@
 			"brand": "NEW BALANCE",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-04T17:29:49.178Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516533006": {
 			"name": "Lory Leather Ankle Boots",
@@ -12196,7 +10565,7 @@
 			"brand": "MAJE",
 			"notifiedPrice": 312,
 			"notifiedAt": "2026-12-01T12:36:14.146Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"90470644004": {
 			"name": "Leather Loafers With Buckles",
@@ -12266,14 +10635,14 @@
 			"brand": "GIVENCHY",
 			"notifiedPrice": 699,
 			"notifiedAt": "2026-12-03T13:58:44.167Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20519878003": {
 			"name": "Isla Striped Espadrille Flats",
 			"brand": "CHLOÉ",
 			"notifiedPrice": 499,
 			"notifiedAt": "2026-12-03T13:58:44.167Z",
-			"lastSeen": "2026-12-12T03:48:30.622Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517770002": {
 			"name": "Loafer Suede Boots",
@@ -12357,7 +10726,7 @@
 			"brand": "NEW BALANCE",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-12-04T17:29:52.971Z",
-			"lastSeen": "2026-12-10T04:44:44.121Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20535793001": {
 			"name": "Abzorb 2010 Sneakers",
@@ -12371,7 +10740,7 @@
 			"brand": "NEW BALANCE",
 			"notifiedPrice": 99,
 			"notifiedAt": "2026-12-04T17:29:52.971Z",
-			"lastSeen": "2026-12-09T13:49:17.872Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516285001": {
 			"name": "Handball Spezial Shoes",
@@ -12595,7 +10964,7 @@
 			"brand": "SANDRO",
 			"notifiedPrice": 436,
 			"notifiedAt": "2026-12-05T17:33:40.754Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20517770001": {
 			"name": "Loafer Suede Boots",
@@ -12658,7 +11027,7 @@
 			"brand": "BURBERRY",
 			"notifiedPrice": 1050,
 			"notifiedAt": "2026-12-07T14:21:12.356Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516551002": {
 			"name": "Margot Embellished Suede Ballet Flats",
@@ -12756,7 +11125,7 @@
 			"brand": "AEYDE",
 			"notifiedPrice": 399,
 			"notifiedAt": "2026-12-09T01:07:40.144Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20417328002": {
 			"name": "Florida Exquisite Patent Leather Slide Sandals",
@@ -12917,7 +11286,7 @@
 			"brand": "NEW BALANCE",
 			"notifiedPrice": 129,
 			"notifiedAt": "2026-12-12T19:01:20.068Z",
-			"lastSeen": "2026-12-14T00:14:49.435Z"
+			"lastSeen": "2026-12-14T14:58:51.938Z"
 		},
 		"20516283003": {
 			"name": "Adistar Control 5 Shoes",
@@ -12946,6 +11315,13 @@
 			"notifiedPrice": 799,
 			"notifiedAt": "2026-12-14T00:14:49.828Z",
 			"lastSeen": "2026-12-14T00:14:49.828Z"
+		},
+		"20516535006": {
+			"name": "Ellis Suede Loafers",
+			"brand": "JIMMY CHOO",
+			"notifiedPrice": 799,
+			"notifiedAt": "2026-12-14T14:58:52.310Z",
+			"lastSeen": "2026-12-14T14:58:52.310Z"
 		}
 	}
 }
